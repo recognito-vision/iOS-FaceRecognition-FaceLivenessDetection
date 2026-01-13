@@ -60,7 +60,7 @@ To use the Recognito SDK in your iOS project, follow these steps:
   <img src="https://github.com/recognito-vision/iOS-FaceRecognition-FaceLivenessDetection/assets/153883841/11d372e1-3c06-4efd-b8ed-f15c384dfe92" alt="facesdkframework" width="70%"><br/><br/>
   <img src="https://github.com/recognito-vision/iOS-FaceRecognition-FaceLivenessDetection/assets/153883841/1144eb7c-89b7-4e1c-857e-cd468f1f986f" alt="BridgingHeader" width="70%">
 
-#### 2. Application License (One-Time License)
+#### 2. Application License
 - For trial license, share your Bundle ID.
   
   <img src="https://github.com/recognito-vision/iOS-FaceRecognition-FaceLivenessDetection/assets/153883841/34f12b4f-144f-44eb-8cbe-ab957eab071c" alt="BundleID" width="70%">
